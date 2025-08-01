@@ -1,0 +1,27 @@
+{
+  "name": "threejs-animations",
+  "version": "1.2.4",
+  "description": "A package for three.js light and transformations animations",
+  "homepage": "https://vasyl-trefilov.github.io/threejs-animations",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vasyl-Trefilov"
+  },
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "scripts": {
+    "test": "echo \"Coming soon\" && exit 0"
+  },
+  "author": "Vasyl Trefilov",
+  "license": "MIT",
+  "keywords": [
+    "three.js",
+    "animations",
+    "3D",
+    "graphics",
+    "webgl",
+    "transformations",
+    "light",
+    "threejs"
+  ]
+}
